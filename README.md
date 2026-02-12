@@ -1,0 +1,2 @@
+# MuYaOS
+OS THAT MADE by CRAZY enthusiastic Dev THAT DONT EVEN KNOW HOW OS WAS MADE(bynow)
